@@ -11,13 +11,17 @@ body {
     background-attachment: fixed;
 
     font-family: 'quicksand', sans-serif;
+
+    
 }
 
 #site-header{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: white;
+    background-color: rgba(93, 207, 245, 0.345);
+    backdrop-filter: blur(7.8px);
+    -webkit-backdrop-filter: blur(7.8px);
     padding: 14px;
     margin-left: 20px;
     margin-right: 20px;
@@ -29,17 +33,36 @@ body {
 
 #site-header a {
     margin-left: 1%;
-    color: #4e4d88;
+    color: #23303C;
+
     text-decoration: none;
+    filter: drop-shadow(3px 3px 2px rgba(0, 0, 0, 0.15));
 }
 
 #site-header a img {
     display: block;
     max-height: 40px;
     width: auto;
-    filter: drop-shadow(3px 3px 2px rgba(0, 0, 0, 0.15));
+    
     margin-right: 1%;
     padding-right:8px;
     padding-left:8px;
+}
+
+.container {
+    padding-top: 20px;
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    align-self: center;
+    filter: drop-shadow(3px 3px 2px rgba(0, 0, 0, 0.15));
+}
+
+.site-title {
+    font-size: 1.4em;
+    color: #225ad4;
+    align-self: center;
+    text-decoration: none;
+    font-weight: bold;
 }
 
